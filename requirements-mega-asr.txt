@@ -1,0 +1,14 @@
+# Optional runtime dependencies for ASR_ENGINE=mega-asr.
+# Install after the base requirements:
+#   python -m pip install -r requirements.txt
+#   python -m pip install -r requirements-mega-asr.txt
+#
+# qwen-asr currently pulls Gradio, which may ask for newer FastAPI/Starlette
+# than the backend pins. Gradio is not used by VoiceInject's runtime path.
+qwen-asr
+torchaudio
+safetensors
+soundfile
+peft
+psutil
+zhconv
